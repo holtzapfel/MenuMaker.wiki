@@ -1,4 +1,4 @@
-# GUIDE: Installing MenuMaker
+# Install MenuMaker
 Follow the instructions below to utilize MM in your app.
 ## 1. Insert gradle dependency into module build.gradle file
 ```gradle
