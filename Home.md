@@ -1,12 +1,11 @@
 # Welcome to the MenuMaker wiki!
+Use this wiki to discover useful information to help build and perfect your ideal menu.
+## Getting Started
+### Install MenuMaker
+The first step is to install MM in your app.  
 
-Tired of creating and recreating a settings menu?  Quit spending so much time on a menu that (if done correctly) nobody notices!  Use **Menu Maker** in your app today!
+- [Installation Instructions](https://github.com/holtzapfel/MenuMaker/wiki/Installation-Instructions)
+## Guides
+Follow these step-by-step walkthroughs if you need some guidance!  
 
-### Features
-- Easy to use API
-- Create a deep structured menu with multiple pages
-- Generate true/false menu items with switches
-- Customizable text options
-- Add icons for a unique look
-- Modify menu items while in use
-- Compatible with API level 15 and above
+- [Creating a Basic Menu](https://github.com/holtzapfel/MenuMaker/wiki/Creating-a-Basic-Menu)
