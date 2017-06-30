@@ -1,7 +1,7 @@
 # GUIDE: Creating a Basic Menu
 Follow the steps below to create a simple, single-paged menu.
 
-**Important:** _If you have not yet installed MenuMaker in your app, follow the steps on the Installation Instructions wiki page._
+**Important:** _If you have not yet installed MenuMaker in your app, follow the steps on the [Installation Instructions](https://github.com/holtzapfel/MenuMaker/wiki/Installation-Instructions) wiki page._
 ## Step 1: Determine the menu's structure
 The basic premise of MenuMaker is to create Pages containing menu items.  All items involved, including Pages, should have an associated unique **int** ID.  When creating a new menu, I like to start off by defining each ID so that I can visualize the menu's structure.  For this basic menu, we will create one page that will contain three items.
 ```java
