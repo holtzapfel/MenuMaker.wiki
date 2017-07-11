@@ -2,7 +2,7 @@
 Follow the instructions below to utilize MM in your app.
 ## 1. Insert gradle dependency into module build.gradle file
 ```gradle
-compile 'com.github.holtzapfel:MenuMaker:v1.0.0'
+compile 'com.github.holtzapfel:MenuMaker:v1.0.2'
 ```
 ## 2. Create new activity that extends **MMActivity**
 ```java
