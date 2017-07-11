@@ -7,7 +7,7 @@ compile 'com.github.holtzapfel:MenuMaker:v1.0.2'
 ## 2. Create new activity that extends **MMActivity**
 ```java
 public class MainActivity extends MMActivity{
-...
+
 }
 ```
 That's it!  Now, get started by [Creating a Basic Menu](https://github.com/holtzapfel/MenuMaker/wiki/Creating-a-Basic-Menu).
